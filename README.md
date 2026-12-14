@@ -1,5 +1,62 @@
--  Hi, I’m JoseChiconela (Onix!)
-  
--  I’m a software developer with a strong focus on backend and mobile development. Currently, I'm honing my skills in mobile development, particulary using tools like React Native. However, I'am also expanding my expertise beyond this niche. In terms of my background, I have a solid doundation in languages like JavaScript and TypeScript, as well as experience with Java
+Hi, I’m José Chiconela
 
--  Now, I'm driven to explore the vast landscape of technology to continuously enhance my skills and contribute positivily to the field. I'm passionate about leveraging technology to create impactful soluctions that benefit others.
+I’m a Software Engineer focused on backend development and building independent software systems.
+
+I enjoy working with APIs, databases, system architecture, and the engineering decisions behind reliable applications. I’m also interested in exploring how AI and data engineering can be integrated into software systems.
+
+About Me
+
+* Focused on Backend Engineering and Software Development.
+* Experienced with building REST APIs, authentication systems, and web applications.
+* Exploring Data Engineering, AI integrations, and Retrieval-Augmented Generation (RAG).
+* Continuously improving my understanding of software architecture and system design.
+
+Tech Stack
+
+Languages
+
+* JavaScript, TypeScript, Java
+
+Backend
+
+* Node.js, NestJS, Spring Boot
+* REST APIs, JWT Authentication
+* WebSockets
+
+Frontend
+
+* React, Next.js, React Native
+* HTML, CSS
+
+Databases
+
+* MongoDB, MySQL
+
+Tools & Platforms
+
+* Git, GitHub, Docker, GCP
+* CI/CD
+
+AI & Data
+
+* RAG, Embeddings, Prompt Engineering
+* OpenAI, Claude, Hugging Face
+
+Featured Projects
+
+Trustlin
+A platform for collecting, organizing, and showcasing customer testimonials and experiences.
+
+Scheuor
+A collaborative workspace featuring messaging, video calls, and AI-powered assistants.
+
+Currently Exploring
+
+* Data Engineering fundamentals and data workflows.
+* AI integration in software applications.
+* RAG architectures and practical applications.
+* Software architecture and scalable backend systems.
+
+⸻
+
+Always learning, building, and improving.
